@@ -104,30 +104,3 @@ This project is released under the MIT License. See the `LICENSE` file for detai
 ## Contact
 
 If you try this repo, please open an issue or contact the maintainer with feedback and notes about dataset variations you used.
-
-# VISION11
-
-## Backend & Frontend Quickstart
-
-- Start the backend (FastAPI):
-
-```bash
-source venv/bin/activate
-pip install -r backend/requirements.txt
-uvicorn backend.main:app --reload --port 8001
-```
-
-- Start the frontend (Next.js):
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-The frontend expects the backend at `http://localhost:8000` and will upload videos via `/upload`.
-
-## Pushing this project to GitHub (step-by-step)
-
-See `GITHUB_PUSH.md` for commands and options to create a remote repository and push this code.
-# 11vision
